@@ -1,22 +1,22 @@
 # General information about mavensoapproject-1.0-SNAPSHOT API.
-A szolgáltatást a [GDPR projekt](http://www.index.hu) szállítja.
+Az Üzleti szolgáltatás-t a [GDPR projekt](http://www.index.hu) szállítja.
 
-## Szolgáltatás azonosítója
+## Üzleti szolgáltatás azonosítója
 IRS_001394_L2A003
 
-## Szolgáltatás neve
+## Üzleti szolgáltatás neve
 Alap szerződésadatok nyújtása
 
-## Szolgáltatás állapota
+## Üzleti szolgáltatás állapota
 Új, fejlesztés alatt kévő szolgáltatás.
 
-## Business descriprion of functionality.
+## Üzleti szolgáltatás funkció magyarázata.
 Üzetileg a szolgáltatás ezt és ezt így és így csinálja.
 
-### Bemenő adatok
+### Bemenő üzleti adatok
 * szerződés azonosító
 
-### Kimenő adatok
+### Kimenő üzleti adatok
 * módózat Név
 * módozat típus
 * ügyfél azonosító
@@ -29,7 +29,7 @@ Alap szerződésadatok nyújtása
 ## napi csúcs(óra) hívás-szám
 1000
 
-## Technical descriptoion of functionality.
+## az Üzleti szolgáltatás működésének technikai leírása.
 Technikailag a szolgáltatás ezt és ezt így és így csinálja.
 
 ### Nyújtó rendszer
