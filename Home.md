@@ -14,14 +14,14 @@ Alap szerződésadatok nyújtása
 Üzetileg a szolgáltatás ezt és ezt így és így csinálja.
 
 ### Bemenő adatok
-szerződés azonosító
+* szerződés azonosító
 
 ### Kimenő adatok
-módózat Név
-módozat típus
-ügyfél azonosító
-ügyfél kontakt telefonszám
-ügyfél kontakt email
+* módózat Név
+* módozat típus
+* ügyfél azonosító
+* ügyfél kontakt telefonszám
+* ügyfél kontakt email
 
 ## Napi hívás-szám
 10000
@@ -33,7 +33,9 @@ módozat típus
 Technikailag a szolgáltatás ezt és ezt így és így csinálja.
 
 ### Nyújtó rendszer
-Portfolió
+* Portfolió
 
+### Hívó rendszer(ek)
+* SelfCare
 
 
